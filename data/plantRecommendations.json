@@ -1,0 +1,242 @@
+{
+  "Tanah_Gambut": {
+    "optimal": [
+      {
+        "name": "Nanas",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Nanas tumbuh optimal di tanah asam (pH 4.5-5.5). Tanam dengan jarak 30-40cm. Panen dalam 12-18 bulan setelah tanam.",
+        "tips": ["Pastikan drainase baik untuk cegah busuk akar", "Tambah pupuk organik setiap 3 bulan", "Hindari genangan air", "Mulsa untuk jaga kelembaban"]
+      },
+      {
+        "name": "Kelapa Sawit",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Sawit membutuhkan kelembaban tinggi dan tanah dalam. Tanam bibit umur 12 bulan dengan jarak 9x9m. Panen perdana tahun ke-3.",
+        "tips": ["Jaga kelembaban tanah konsisten", "Pupuk NPK setiap 3 bulan", "Kontrol hama kumbang tanduk", "Pangkas pelepah kering rutin"]
+      },
+      {
+        "name": "Sagu",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Sagu sangat toleran terhadap tanah gambut basah. Tumbuh baik di lahan tergenang. Panen batang umur 7-15 tahun.",
+        "tips": ["Tidak butuh perawatan intensif", "Tahan genangan permanen", "Bisa sebagai tanaman konservasi"]
+      }
+    ],
+    "alternative": [
+      {
+        "name": "Karet",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Sedang",
+        "guide": "Karet bisa tumbuh di gambut dangkal (<3m). Sadap dimulai tahun ke-5-7. Produktif hingga 25 tahun.",
+        "modification": "Buat drainase agar tidak tergenang, tambah kapur dolomit 1 ton/ha untuk stabilkan pH"
+      },
+      {
+        "name": "Pinang",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Mudah",
+        "guide": "Pinang toleran tanah asam. Panen buah mulai tahun ke-5. Bisa tumpangsari dengan tanaman lain.",
+        "modification": "Tambah kompos 10kg per lubang tanam"
+      }
+    ]
+  },
+  "Tanah_Liat": {
+    "optimal": [
+      {
+        "name": "Padi",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Padi sawah sangat cocok untuk tanah liat karena mampu menahan air. Periode tanam 3-4 bulan. Butuh pengairan teratur.",
+        "tips": ["Bajak tanah 2 minggu sebelum tanam", "Jaga ketinggian air 5-10cm saat vegetatif", "Pupuk Urea, SP36, KCl sesuai dosis", "Keringkan 2 minggu sebelum panen"]
+      },
+      {
+        "name": "Kedelai",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Kedelai cocok di lahan bekas padi (palawija). Tanam saat musim kemarau untuk cegah busuk polong. Panen 80-90 hari.",
+        "tips": ["pH ideal 6-7, kapur jika terlalu asam", "Jarak tanam 40x15cm (2-3 biji/lubang)", "Irigasi saat berbunga penting", "Pupuk SP36 saat tanam"]
+      },
+      {
+        "name": "Tebu",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Tebu butuh tanah dalam dan subur. Tanah liat ideal karena tahan kering. Panen 10-12 bulan (plant cane).",
+        "tips": ["Buat alur tanam dalam 30cm", "Jarak barisan 90-110cm", "Pupuk NPK bertahap", "Bumbun 2-3 kali"]
+      }
+    ],
+    "alternative": [
+      {
+        "name": "Jagung",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Mudah",
+        "guide": "Jagung bisa tumbuh di tanah liat dengan drainase baik. Panen 90-110 hari. Butuh sinar penuh.",
+        "modification": "Buat guludan tinggi 30cm untuk drainase optimal, tambah pupuk kandang 5 ton/ha"
+      },
+      {
+        "name": "Genjer",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sangat Mudah",
+        "guide": "Sayuran air ini tumbuh liar di sawah atau kolam. Panen kontinu setiap minggu setelah 30 hari tanam.",
+        "modification": "Tanam di area tergenang atau parit sawah"
+      }
+    ]
+  },
+  "Tanah_Merah_Kuning": {
+    "optimal": [
+      {
+        "name": "Jagung",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Jagung toleran pH rendah (5-6.5). Tanam saat awal musim hujan. Panen pipilan kering 90-110 hari.",
+        "tips": ["Tambah kapur 1-2 ton/ha untuk naikkan pH", "Pupuk kandang 5 ton/ha saat olah tanah", "Jarak tanam 75x25cm", "Tutup mulsa plastik atau jerami"]
+      },
+      {
+        "name": "Singkong",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sangat Mudah",
+        "guide": "Singkong sangat toleran tanah asam dan miskin hara. Minimal perawatan. Panen umbi 8-12 bulan.",
+        "tips": ["Tanam stek 15-20cm dengan 2-3 mata tunas", "Jarak 100x100cm", "Bumbun sekali umur 1 bulan", "Tahan kering hingga 6 bulan"]
+      },
+      {
+        "name": "Kacang Tanah",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Kacang tanah cocok di tanah gembur dengan drainase baik. Panen 90-110 hari. Bagus untuk rotasi tanaman.",
+        "tips": ["Kapur 500kg/ha untuk Ca", "Buat guludan 30cm", "Jarak 40x20cm", "Hindari genangan air"]
+      }
+    ],
+    "alternative": [
+      {
+        "name": "Ubi Jalar",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Mudah",
+        "guide": "Ubi jalar toleran pH 4.5-7. Tumbuh baik di tanah gembur. Panen 3-4 bulan. Bisa 2-3 kali panen per tahun.",
+        "modification": "Tambah pupuk organik 2-3 ton/ha, buat guludan tinggi untuk drainase"
+      },
+      {
+        "name": "Pisang",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Sedang",
+        "guide": "Pisang butuh hara cukup dan air teratur. Panen tandan 10-12 bulan. Produktif hingga 5 tahun.",
+        "modification": "Pupuk NPK + kompos rutin setiap bulan, mulsa tebal, irigasi teratur"
+      },
+      {
+        "name": "Nanas",
+        "suitability": "Cocok",
+        "difficulty": "Mudah",
+        "guide": "Nanas toleran tanah asam. Tanam di lereng untuk drainase. Panen 14-18 bulan.",
+        "modification": "Tambah pupuk organik untuk tingkatkan hara"
+      }
+    ]
+  },
+  "Tanah_Pasir": {
+    "optimal": [
+      {
+        "name": "Kelapa",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Kelapa ideal di pesisir berpasir. Drainase sangat baik, tahan garam. Panen buah dimulai tahun ke-5-7, produktif 60 tahun.",
+        "tips": ["Tahan garam dan angin kencang", "Minim pupuk, cukup kompos", "Jarak tanam 9x9m (segitiga)", "Tumpangsari dengan pisang/nanas"]
+      },
+      {
+        "name": "Semangka",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Semangka butuh tanah gembur dan drainase sempurna. Panen 60-80 hari. Harga jual tinggi.",
+        "tips": ["Mulsa plastik hitam perak", "Drip irrigation untuk efisiensi air", "Kapur 1 ton/ha", "Jarak tanam 3x1m", "Pangkas tunas lateral"]
+      },
+      {
+        "name": "Melon",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Melon seperti semangka, butuh drainase sempurna dan sinar penuh. Panen 65-75 hari. Nilai ekonomi tinggi.",
+        "tips": ["Greenhouse untuk kualitas premium", "Fertigasi dengan NPK larut", "Seleksi buah 1-2 per tanaman", "Jaring penggantung buah"]
+      }
+    ],
+    "alternative": [
+      {
+        "name": "Kacang Hijau",
+        "suitability": "Cocok",
+        "difficulty": "Mudah",
+        "guide": "Kacang hijau toleran kekeringan dan tanah miskin. Panen cepat 55-65 hari. Cocok untuk rotasi.",
+        "modification": "Irigasi minimal saat berbunga dan pengisian polong"
+      },
+      {
+        "name": "Wortel",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Sedang",
+        "guide": "Wortel butuh tanah gembur dalam (30cm) agar umbi panjang sempurna. Panen 90-120 hari.",
+        "modification": "Tambah kompos 10 ton/ha + pasir untuk gembur, pH 6-6.5"
+      },
+      {
+        "name": "Bawang Merah",
+        "suitability": "Cocok dengan Modifikasi",
+        "difficulty": "Sedang",
+        "guide": "Bawang merah butuh drainase sempurna, tidak tahan genangan. Panen 60-70 hari.",
+        "modification": "Guludan tinggi, kompos 5 ton/ha, mulsa jerami, irigasi teratur tapi tidak genang"
+      }
+    ]
+  },
+  "Tanah_Subur_Humus": {
+    "optimal": [
+      {
+        "name": "Cabai",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Cabai butuh tanah subur pH 6-7 dan perawatan intensif. Panen kontinu 3-6 bulan. Harga jual stabil.",
+        "tips": ["Mulsa jerami tebal 10cm", "Ajir bambu setinggi 1m", "Semprot pestisida organik rutin", "Pupuk NPK tiap 2 minggu", "Pangkas tunas tua"]
+      },
+      {
+        "name": "Tomat",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sedang",
+        "guide": "Tomat produktif di tanah subur gembur. Butuh sinar penuh 8 jam. Panen bertahap 60-90 hari.",
+        "tips": ["Guludan tinggi 30cm untuk drainase", "Ajir setinggi 1.5m atau tali gantung", "Pemangkasan tunas air wajib", "Drip irrigation hemat air", "Hindari air kena daun"]
+      },
+      {
+        "name": "Terong",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Mudah",
+        "guide": "Terong mudah dirawat, tahan hama, produktif. Panen kontinu 3-4 bulan setelah tanam 60 hari.",
+        "tips": ["Jarak 60x60cm", "Pupuk kandang 10 ton/ha", "Panen saat muda lebih empuk", "Buang buah tua untuk rangsang bunga baru"]
+      },
+      {
+        "name": "Paprika",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sulit",
+        "guide": "Paprika butuh tanah sangat subur dan iklim sejuk. Greenhouse recommended. Panen 90-120 hari. Harga premium.",
+        "tips": ["Suhu ideal 18-25°C", "Kelembaban 60-70%", "Fertigasi dengan nutrisi AB mix", "Penyerbukan manual", "Seleksi buah untuk kualitas"]
+      }
+    ],
+    "alternative": [
+      {
+        "name": "Sawi",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sangat Mudah",
+        "guide": "Sawi cepat panen, cocok pemula. Toleran naungan 30%. Panen 30-40 hari. Bisa tanam kontinu.",
+        "modification": "Tidak perlu modifikasi, pupuk dasar kompos saja cukup"
+      },
+      {
+        "name": "Bayam",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sangat Mudah",
+        "guide": "Bayam sangat mudah, cepat tumbuh, tahan naungan 50%. Panen 25-35 hari. Cocok pekarangan.",
+        "modification": "Tidak perlu modifikasi, tanah subur sudah ideal"
+      },
+      {
+        "name": "Mentimun",
+        "suitability": "Cocok",
+        "difficulty": "Mudah",
+        "guide": "Mentimun merambat, butuh rambatan 2m. Panen kontinu 50-70 hari. Produktif hingga 3 bulan.",
+        "modification": "Buat para-para bambu atau tali vertikal, mulsa plastik"
+      },
+      {
+        "name": "Kangkung",
+        "suitability": "Sangat Cocok",
+        "difficulty": "Sangat Mudah",
+        "guide": "Kangkung paling mudah, bisa di air atau darat. Panen 25-30 hari. Bisa 10-12 kali panen per tahun.",
+        "modification": "Kangkung darat: tanah gembur. Kangkung air: kolam atau parit"
+      }
+    ]
+  }
+}
