@@ -11,13 +11,4 @@
 -keep class com.swmansion.reanimated.** { *; }
 -keep class com.facebook.react.turbomodule.** { *; }
 
-# TensorFlow Lite (react-native-fast-tflite)
--keep class org.tensorflow.lite.** { *; }
--keep class org.tensorflow.lite.gpu.** { *; }
--keepclassmembers class org.tensorflow.lite.** { *; }
--dontwarn org.tensorflow.lite.gpu.**
-
-# Expo modules
--keep class expo.modules.** { *; }
-
 # Add any project specific keep options here:

@@ -254,7 +254,7 @@ export default function App() {
   const cameraRef = useRef(null);
 
   // Load TFLite Model
-  const model = useTensorflowModel(require('./assets/prospera_unfrozen_final_flex.tflite'));
+  const model = useTensorflowModel(require('./assets/prospera_soil_model_t4_62acc.tflite'));
 
   useEffect(() => {
     if (model.state === 'error') {
